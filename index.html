@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accounting Hub - Premium Financial Platform</title>
+    <meta name="description" content="Premium financial services, professional consulting, interactive calculators, and secure document upload for corporate clients in Al Khobar.">
+    <!-- Google Fonts: Inter & Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Custom Cursor -->
+    <div id="custom-cursor"></div>
+    <div id="custom-cursor-dot"></div>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo" id="logo-link">
+                Accounting<span class="gold-text">Hub</span>
+            </a>
+            <nav class="nav-menu">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#calculator" class="nav-link">Calculator</a>
+                <a href="#booking" class="nav-link">Consultation</a>
+                <a href="#portal" class="nav-link">Client Portal</a>
+            </nav>
+            <a href="#booking" class="btn btn-primary btn-nav" id="nav-cta-btn">Book Consultation</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="section hero-section" id="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="badge">Wealth & Growth Management</span>
+                <h1 class="hero-title">Elevate Your <br><span class="gold-text italic">Financial Strategy</span></h1>
+                <p class="hero-subtitle">Experience Bespoke Financial Architecture. Designed for ambitious enterprises and private portfolios looking for unmatched precision and prestige.</p>
+                <div class="hero-actions">
+                    <a href="#booking" class="btn btn-primary">Begin Consultation</a>
+                    <a href="#services" class="btn btn-secondary">Explore Services</a>
+                </div>
+            </div>
+            <div class="hero-graphic-container">
+                <div class="growth-card glass">
+                    <div class="card-header">
+                        <h4>Strategic Growth Index</h4>
+                        <span class="card-trend">+24.8% YTD</span>
+                    </div>
+                    <div class="graph-visual">
+                        <!-- Abstract 3D/CSS financial graphic -->
+                        <div class="bar-chart">
+                            <div class="bar" style="--height: 40%"></div>
+                            <div class="bar" style="--height: 55%"></div>
+                            <div class="bar animate-gold" style="--height: 75%"></div>
+                            <div class="bar" style="--height: 65%"></div>
+                            <div class="bar animate-pulse-gold" style="--height: 95%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="floating-circle circle-1"></div>
+                <div class="floating-circle circle-2"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services / Booking / Widgets Section -->
+    <section class="section services-section" id="services">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="badge">Our Expertise</span>
+                <h2>Financial Solutions Formulated For Impact</h2>
+                <p>Navigating complexity with elegance and modern digital infrastructure.</p>
+            </div>
+            
+            <div class="grid grid-3">
+                <div class="service-card glass">
+                    <div class="service-icon">💼</div>
+                    <h3>Corporate Advisory</h3>
+                    <p>Strategic structural consulting, corporate tax alignment, and premium asset valuation.</p>
+                </div>
+                <div class="service-card glass">
+                    <div class="service-icon">📊</div>
+                    <h3>Bespoke Auditing</h3>
+                    <p>Absolute precision compliance checks and high-fidelity transparent reporting.</p>
+                </div>
+                <div class="service-card glass">
+                    <div class="service-icon">🛡️</div>
+                    <h3>Wealth Protection</h3>
+                    <p>Securing generational legacies through tailored financial engineering.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Combined Widget Section (Calculator + Upload) -->
+    <section class="section widget-section" id="calculator">
+        <div class="container grid grid-2">
+            <!-- Tax Calculator Widget -->
+            <div class="widget-card glass" id="calc-container">
+                <span class="badge">Financial Calculator</span>
+                <h3>Corporate Tax Estimator</h3>
+                <p class="widget-desc">Obtain a high-level estimate of your projected effective tax rate.</p>
+                
+                <div class="calc-form">
+                    <div class="form-group">
+                        <label for="annual-revenue">Annual Revenue (SAR)</label>
+                        <input type="number" id="annual-revenue" value="2500000" step="50000">
+                    </div>
+                    <div class="form-group">
+                        <label for="operating-expenses">Operating Expenses (SAR)</label>
+                        <input type="number" id="operating-expenses" value="1200000" step="50000">
+                    </div>
+                    <div class="form-group">
+                        <label for="deductions">Additional Deductions / Exemptions (SAR)</label>
+                        <input type="number" id="deductions" value="150000" step="10000">
+                    </div>
+                    <div class="calc-result">
+                        <div class="result-item">
+                            <span>Estimated Net Profit</span>
+                            <strong id="net-profit">1,150,000 SAR</strong>
+                        </div>
+                        <div class="result-item">
+                            <span>Estimated Corporate Tax (20%)</span>
+                            <strong class="gold-text" id="tax-due">230,000 SAR</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Secure Upload Portal Preview -->
+            <div class="widget-card glass" id="portal">
+                <span class="badge">Client Portal Preview</span>
+                <h3>Secure Document Vault</h3>
+                <p class="widget-desc">End-to-end encrypted ledger and document transmission gateway.</p>
+                
+                <div class="upload-area" id="drop-zone">
+                    <div class="upload-icon">🔒</div>
+                    <h4>Drag & Drop Financial Records</h4>
+                    <p>Accepts PDF, XLSX, DOCX (Max 25MB)</p>
+                    <input type="file" id="file-input" style="display: none;" multiple>
+                    <button class="btn btn-secondary btn-sm" id="select-files-btn">Browse Files</button>
+                </div>
+                
+                <div class="file-list" id="uploaded-files-preview">
+                    <!-- Files will dynamically appear here -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Consultation Booking Module -->
+    <section class="section booking-section" id="booking">
+        <div class="container max-width-md">
+            <div class="widget-card glass booking-card">
+                <div class="text-center">
+                    <span class="badge">Calendar Vault</span>
+                    <h2>Secure Your Consultation</h2>
+                    <p>Select your alignment window with our senior partners.</p>
+                </div>
+                
+                <form id="booking-form" class="booking-grid">
+                    <div class="form-group">
+                        <label for="client-name">Your Full Name</label>
+                        <input type="text" id="client-name" required placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label for="client-email">Corporate Email</label>
+                        <input type="email" id="client-email" required placeholder="name@corporation.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="service-type">Advisory Tier</label>
+                        <select id="service-type">
+                            <option>Corporate Tax Planning</option>
+                            <option>Strategic Auditing & Risk</option>
+                            <option>Generational Asset Protection</option>
+                            <option>General Accounting consultation</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="booking-date">Requested Date</label>
+                        <input type="date" id="booking-date" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-full" style="grid-column: span 2;">Validate & Book Slot</button>
+                </form>
+                <div id="booking-success-message" class="booking-success hidden">
+                    <h3>✓ Appointment Registered</h3>
+                    <p>A secure invitation and digital signature proposal have been sent to your email.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo">Accounting<span class="gold-text">Hub</span></a>
+                <p>Strategic clarity. Absolute compliance. Designed for enterprise excellence.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#calculator">Tax Estimator</a></li>
+                    <li><a href="#booking">Consultation</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Saudi Arabia Office</h4>
+                <p>Location: Al Khobar, KSA</p>
+                <p>Phone: +966 50 123 4567 (Dummy Support)</p>
+                <p>Email: advisory@accountinghub.sa</p>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 Accounting Hub. All rights reserved. Premium FinTech Architecture.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
